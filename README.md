@@ -2,8 +2,8 @@
 
 Automatically updated repository of free public proxies. Hourly refreshed HTTP/HTTPS proxies in both TXT and JSON formats with a web interface.
 
-**Last Updated:** `Monday 21-12-2026 23:19:10 UTC`  
-**Total Proxies:** `4493`
+**Last Updated:** `Tuesday 22-12-2026 04:35:58 UTC`  
+**Total Proxies:** `4352`
 
 ## Features
 - Multiple reliable sources
